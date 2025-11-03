@@ -1,0 +1,61 @@
+[alias]
+        ai = add --interactive
+        au = add --update
+
+        c = commit
+        ca = commit --amend
+        caa = commit -a --amend -C HEAD
+        cm = commit -m
+        cas = commit -a -s
+        cma = commit -a -m
+        cmas = commit -a -s -m
+        cl = clean -xdf
+
+        r = reset
+        r1 = reset HEAD^
+        r2 = reset HEAD^^
+        rh = reset --hard
+        rh1 = reset HEAD^ --hard
+        rh2 = reset HEAD^^ --hard
+
+        rb = rebase
+        rc = rebase --continue
+        ri = rebase -i
+
+        fp = format-patch
+        fp1 = format-patch HEAD^
+        fp2 = format-patch HEAD^^
+
+        ap = apply-patch
+
+        st = status
+        sh = show
+        d = diff
+        a = add
+        co = checkout
+        b = branch
+        bco = checkout -b
+        l = log
+
+        ph = push
+        pl = fetch --tags -p
+
+        m = merge --ff-only
+
+        pm = "!git fetch --tags -p && git merge --ff-only"
+
+        su = branch --set-upstream-to
+        sum = branch --set-upstream-to=origin/main main
+
+        cpd = config push.default simple
+        csp = config format.subjectPrefix "PATCH $(basename $PWD)"
+
+        cp = cherry-pick
+[color]
+        ui = auto
+[push]
+	default = nothing
+[init]
+	defaultBranch = main
+[diff]
+	algorithm = patience
